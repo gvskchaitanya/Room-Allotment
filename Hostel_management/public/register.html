@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Registration | Hostel Management System</title>
+  <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+  <div class="split-register">
+    <div class="register-visual">
+      <img src="https://undraw.co/api/illustrations/undraw_sign_up_n6im.svg" alt="Register Illustration" />
+      <h1>Join HostelSys</h1>
+      <p>Experience seamless hostel management and a smarter student life.</p>
+    </div>
+    <div class="register-form-section">
+      <form id="registerForm" class="register-form">
+        <h2>Student Registration</h2>
+        <p class="register-subtitle">Create your hostel account</p>
+        <div class="input-row">
+          <label for="regName">Full Name</label>
+          <input type="text" id="regName" placeholder="Full Name" required>
+        </div>
+        <div class="input-row">
+          <label for="regEmail">Email</label>
+          <input type="email" id="regEmail" placeholder="Email" required>
+        </div>
+        <div class="input-row">
+          <label for="regPass">Password</label>
+          <input type="password" id="regPass" placeholder="Password" required>
+        </div>
+        <div class="input-row">
+          <label for="regRole">Role</label>
+          <select id="regRole" required>
+            <option value="student" selected>Student</option>
+            <option value="manager">Manager</option>
+          </select>
+        </div>
+        <button type="submit" class="register-btn">Register</button>
+        <div class="register-footer">
+          <a href="login.html">Already have an account? Login</a>
+        </div>
+      </form>
+    </div>
+  </div>
+  <script src="js/register.js"></script>
+</body>
+</html>
